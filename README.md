@@ -32,4 +32,4 @@ Le site est ensuite disponible sur http://127.0.0.1:5000.
 
 ## Mon rôle
 
-J'ai développé la grande majorité du site web (≈ 40 commits sur 43 dans ce dépôt). Le dépôt de l'équipe, avec la partie capteur (base de données, code embarqué) et la soutenance, est sur GitLab : https://gitlab.com/Tidam/projetcapteur2a
+J'ai développé la grande majorité du site web (≈ 40 commits sur 43 dans le dépôt GitLab d'origine). Le dépôt de l'équipe, avec la partie capteur (base de données, code embarqué) et la soutenance, est sur GitLab : https://gitlab.com/Tidam/projetcapteur2a
